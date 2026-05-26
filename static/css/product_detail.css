@@ -1,0 +1,28 @@
+html{
+    background-color: rgba(235, 227, 122, 0.945);
+}
+h1{
+    background-color: rgb(202, 8, 236);
+    text-align: center;
+    border-radius: 20px;
+}
+#page{
+    display: flex;
+    justify-content: space-around;  
+    background-color: rgba(31, 88, 37, 0.874);
+    border-radius: 30px;
+    padding: 20px;
+}
+.con{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(109, 109, 217);
+    padding: 30px;
+    width: 200px;
+    border-radius: 20px;
+}
+#page .im img{
+    border-radius: 20px;
+    width: 270px;
+    height: 300px;
+}

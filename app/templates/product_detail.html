@@ -1,0 +1,28 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/product_detail.css' %}">
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>DETAILS</h1>
+    <section id="page">
+        <div class="im">
+            <img src="{{ b.product_image.url }}" alt="">
+        </div>
+
+        <div class="con">
+            <h2>Name : {{ b.product_name }}</h2>
+            <h3>Price : {{ b.product_price }}</h3>
+            <h3>Description : {{ b.product_desc }}</h3>
+            <h3>Email : {{ b.product_email }}</h3>
+        </div>
+    </section>
+</body>
+
+</html>

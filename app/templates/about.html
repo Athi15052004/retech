@@ -1,0 +1,42 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/about.css' %}">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+    <h1>ABOUT  PYTHON</h1>
+    </header>
+    <section id="con">
+        <img src="{% static 'image/found.png' %}" alt="">
+        <div class="tit">
+        <h2>HISTORY OF PYTHON</h2>
+        <p>Python was created by <mark>Guido van Rossum</mark> in the late 1980s and officially released in 1991. The language was developed at the Centrum Wiskunde & Informatica (CWI) in the Netherlands. Guido wanted to design a programming language that was simple, readable, and easy for beginners while still being powerful enough for professional developers. He named the language “Python” after the British comedy group “Monty Python,” not after the snake.</p>
+        <p>Before Python, programmers mainly used languages such as C and C++, which were powerful but difficult to learn and required complex code. Guido aimed to solve this problem by creating a language with a clean syntax and fewer lines of code. Python focused on readability and productivity, making programming easier and faster.</p>
+        
+    </div>
+    </section>
+    <section id="main">
+        <p>The first version, Python 1.0, was released in 1991. It included important features such as functions, exception handling, and core data types like lists and dictionaries. These features helped developers write programs more efficiently. Over time, Python gained popularity because it supported multiple programming styles, including procedural, object-oriented, and functional programming.</p>
+        <p>In 2000, Python 2.0 was introduced with many improvements, including better memory management and new features for handling data. Python became widely used in web development, software engineering, automation, and scientific research. However, some design limitations existed in Python 2, which led to the creation of a new version.</p>
+        <p>In 2008, Python 3.0 was released. This version improved the language by removing outdated features and making the syntax more consistent. Although some older Python 2 programs were not directly compatible with Python 3, developers gradually adopted the newer version because of its better performance and long-term support. Today, Python 3 is the standard version used worldwide.</p>
+        <p>Python is now one of the most popular programming languages in the world. It is widely used in fields such as web development, artificial intelligence, machine learning, cybersecurity, data science, game development, and automation. Popular companies like Google, Netflix, Instagram, and Spotify use Python for various applications. Its simplicity, large community support, and vast collection of libraries continue to make Python an excellent choice for beginners and professionals alike.</p>
+    </section>
+    <h2>GALLERY</h2>
+    <section id="gal">
+        <img src="{% static 'image/py1.jpg' %}" alt="">
+        <img src="{% static 'image/py2.jpg' %}" alt="">
+        <img src="{% static 'image/py3.jpg' %}" alt=""><br>
+        <img src="{% static 'image/py4.jpg' %}" alt="">
+        <img src="{% static 'image/py5.jpg' %}" alt="">
+        <img src="{% static 'image/py6.jpg' %}" alt="">
+        
+
+    </section>
+
+</body>
+</html>

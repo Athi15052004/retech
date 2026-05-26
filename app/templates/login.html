@@ -1,0 +1,23 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/login.css' %}"
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center><h1>Login</h1></center><br>
+    <center>
+    <form action="{% url 'login' %}" method="post">
+        {% csrf_token %}
+        Name : <input type="text" name="username"><br><br>
+        Email : <input type="email" name="email"><br><br>
+        Password : <input type="password" name="password"><br><br>
+        <input type="submit" name="login"><br><br>
+        <p>if you are new user? <a href="{% url 'signup' %}">sign up</a></p>
+    </form>
+    </center>
+</body>
+</html>

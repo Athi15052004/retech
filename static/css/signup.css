@@ -1,0 +1,35 @@
+body{
+    background-color:rgb(35, 15, 162);
+}
+h1{
+    background-color: rgb(9, 183, 241);
+    border-radius: 30px;
+    border-style: groove;  
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: bolder;
+    background-color:rgb(102, 232, 102);
+    width: 400px; 
+    margin-top: 40px;
+    box-shadow: 0 0 5px;
+}
+form{
+    color: rgb(8, 8, 0);
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: bolder;
+    background-color:white;
+    padding: 20px;
+    width: 350px;
+    border-radius: 20px;
+    border-color:white;
+    border-style: groove;
+    box-shadow: 0 0 10px;
+
+}
+input{
+    background-color: rgb(125, 181, 231);
+    border-radius: 10px;
+    padding: 3px;
+
+}

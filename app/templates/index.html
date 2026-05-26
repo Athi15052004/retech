@@ -1,0 +1,51 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/index.css' %}">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>PYTHON LANGUAGE</h1>
+        <div class="nav">
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            <li><a href="{% url 'product' %}">Product</a></li>
+            <li><a href="{% url 'signup' %}">Sign up</a></li>
+            <li><a href="{% url 'login' %}">Login</a></li>
+            <li><a href="{% url 'logout' %}">Logout</a></li>
+        </div>
+    </header>
+    <section id="hero">
+        <div class="img">
+        <img src="{% static 'image/image.png' %}" alt="">
+        </div>
+        <div>
+        <h2>What Is Python?</h2>
+        <p>Python is a popular programming language known for its simple syntax and easy readability. It is widely used by beginners and professionals for developing websites, software applications, games, and artificial intelligence systems. Python supports object-oriented, functional, and procedural programming methods, making it flexible for many tasks. It has a large collection of libraries and frameworks that help developers work faster and more efficiently. Python is also used in data science, machine learning, cybersecurity, and automation. Because of its simplicity and powerful features, many companies and educational institutions prefer Python for teaching programming and building modern technology solutions across different industries worldwide.</p>
+        </div>
+
+
+    </section>
+    <section id="foot">
+        <div class="tit1">
+        <h3>DOWNLOAD LINK</h3>
+        </div>
+        <div class="par">
+        <p>Python is a powerful and easy-to-learn programming language used for web development, software creation, data analysis, artificial intelligence, and automation. To start using Python, you need to download and install it on your computer. After downloading, users can write and run Python programs using tools like IDLE, VS Code, or PyCharm. Python is popular because of its simple syntax, readability, and large collection of libraries. It is widely used by beginners, students, and professional developers around the world.</p>
+        <p>download python for your computer by clicking the bellow link     <a href="https://www.python.org/downloads/" target="_blank">click here to download</a>
+</p>
+        
+        </div>
+        
+    </section>
+    <section id="foot1">
+        <div class="h">
+            <h2></h2>
+        </div>
+    </section>
+</body>
+</html>

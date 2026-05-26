@@ -1,0 +1,90 @@
+html{
+    background-color: bisque;
+}
+header h1{
+    background-color: black;
+    color: white ;
+    text-align: center;
+    border-radius: 20px;
+    font-size: xx-large;
+    padding: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+
+}
+#con{
+    display: flex;
+    background-color: white;
+    padding: 20px;
+    border-color: black;
+    border-style: groove;
+    border-radius: 20px;
+    margin-top: -17px;
+}
+#con img{
+    width: 350px;
+    height: 250px;
+    padding: 2px;
+    border-radius: 30px;
+    border-color: black;
+    border-style: groove;
+    margin-top: 17px;
+
+}
+#con .par,.tit{
+    margin-left: 20px;
+
+}
+#con .tit h2{
+    font-size: large;
+    font-weight: bolder;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+}
+#con .tit p{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+
+}
+#main p{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    background-color: white;
+    padding: 10px;
+    border-color: black;
+    border-style: groove;
+    border-radius: 20px;
+    margin-bottom: -10px;
+
+}
+#gal img{
+    height: 300px;
+    width: 300px;
+    margin-top: 1px;
+    border-radius: 30px;
+    padding: 1px;
+    height: 180px;
+    background-color: rgb(2, 0, 11);
+    border-color: black;
+    border-style: double;
+    margin-left: 14px;
+}
+h2{
+     background-color: black;
+    color: white ;
+    text-align: center;
+    border-radius: 20px;
+    font-size: xx-large;
+    padding: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    margin-top: 15px;
+
+}
+#gal{
+    margin-top: -20px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 5px;
+    
+}

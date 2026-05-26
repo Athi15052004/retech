@@ -1,0 +1,26 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/product.css' %}"
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>PRODUCT</h1>
+    <div class="container">
+    {% for i in a %}
+    <div class="card">
+    <img src="{{ i.product_image.url }}" alt="">
+    <h3>{{ i.product_name }}</h3>
+    <h4>{{ i.product_price }}</h4>
+    <p>{{ i.product_desc }}</p>
+    <p>{{ i.product_email }}</p>
+    <a href="{% url 'product_detail' i.id %}"><button>View</button></a>
+    </div>
+
+    {% endfor %}
+    </div>
+</body>
+</html>

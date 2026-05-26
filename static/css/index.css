@@ -1,0 +1,92 @@
+html{
+    background-color: rgb(113, 206, 113);
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: small;
+    font-style: italic;
+    background-color: black;
+    border-radius: 20px;
+    color: white;
+    
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 15px;
+    gap: 1px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: small;
+    font-weight: bolder;
+    font-style: italic;
+    
+}
+.nav a{
+    text-decoration: none;
+    color: black;
+
+}
+header h1{
+    margin-left: 350px;
+} 
+.nav li{
+    margin-right: 10px;
+    border-style: groove;
+    border-color: black;
+    padding: 2px;
+    border-radius: 30px;
+    background-color: rgb(128, 128, 246);
+}
+#hero img{
+    width: 300px;
+    height: 200px;
+    padding: 20px;
+}
+#hero{
+    display: flex;
+    background-color: white;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 20px;
+}
+#hero div p{
+    display: flex;
+    flex-direction: column;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 14px;
+    font-style: italic;
+    margin-top: 20px;
+    
+
+}
+#hero div h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    margin-top: 40px;
+}
+#foot .tit1{
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding: 1px;
+    border-radius: 20px;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    margin-top: 5px;
+
+}
+#foot .par{
+    background-color: white;
+    padding: 20px;
+    margin-top: 5px;
+    border-radius: 20px;
+    font-style: italic;
+}
+
+
+
